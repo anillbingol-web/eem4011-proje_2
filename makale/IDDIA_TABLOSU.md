@@ -1,1 +1,6 @@
-
+| İddia | Kanıt (Hangi Sayı ya da Şekil) | Şekil ya da Tablo | Durum (var / yapılacak) |
+| :--- | :--- | :--- | :--- |
+| Ham PPG sinyalleri üzerinde doğrudan tepe sayımı (find_peaks, distance=10), yüksek kalp atış hızı kestirim hatasına yol açmaktadır. | PhysioNet BUT PPG v2.0.0 veri setinden seçilen 100 kayıtta baseline yöntemiyle MAE = 36,18 BPM ölçülmüş; ham sinyal üzerindeki fazla tepeler zaman düzleminde gösterilmiştir. | Tablo 1 (baseline.csv / sonuclar.csv) ve Şekil 1 | var (Analiz çıktısı mevcut; Overleaf iskeletine 3. haftada eklenecek) |
+| 0,5–4,0 Hz Butterworth bant geçiren filtre ve dinamik belirginlik eşiklemesi (prominence=0.10), kişi bazlı veri sızıntısı olmaksızın kalp atış hızı kestirim hatasını azaltmaktadır. | 14 benzersiz kişi (100 kayıt; 57 test kaydı değerlendirmesi [KONTROL]) üzerinde yürütülen LOSO çapraz doğrulamasında MAE değeri 36,18 BPM'den 9,26 BPM'e düşmüştür. | Tablo 1 (sonuclar.csv), Şekil 2 ve Şekil 3 | var (Analiz çıktısı mevcut; Overleaf iskeletine 3. haftada eklenecek) |
+| Önerilen filtreleme ve eşikleme hattı, uç (aykırı) hataları sınırlandırarak düşük kök ortalama kare hata (RMSE) sağlamaktadır. | RMSE değeri henüz hesaplanmamıştır (RMSE = ___ BPM). | Tablo 1 (ek sütun: ___) | yapılacak |
+| Yöntemin ikinci bir veri setindeki genellenebilirliği ve kayıt başına işlem süresi (ms) doğrulanmıştır. | Yalnızca tek veri seti (BUT PPG v2.0.0, 14 kişi) üzerinde deney yapılmış olup ikinci veri seti MAE değeri (___ BPM) ve işlem süresi (___ ms) ölçülmemiştir. | ___ | yapılacak |
